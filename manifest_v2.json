@@ -1,0 +1,66 @@
+{
+  "item": {
+    "id": "neomusic",
+    "restype": "canopus",
+    "name": "NeoMusic",
+    "description": "面向小米手环打造的 Canopus 原生音乐播放器，突破手环硬件边界，支持蓝牙耳机无线听歌与线性马达发声。<br/><br/><b>核心功能：</b><br/>• 蓝牙耳机 A2DP SBC 无线音频、线性马达 RTP 播放与蓝牙优先无缝切换<br/>• 本地 MP3 解码、双语滚动歌词、圆角专辑封面与全屏动态模糊背景<br/>• 耳机 AVRCP 播放/暂停/切歌控制、3 段与 10 段参量均衡器（EQ）、性能策略切换与睡眠定时<br/>• 配合 AstroBox「NeoMusic 同步器」插件支持本地导入、网易云扫码搜歌与歌单同步<br/><br/><span style=\"color: #ff6b6b; font-weight: 700\">购买与安装前请务必确认手环型号及精确固件版本（需配合 Canopus 模块管理器 2.1.0 及以上版本使用）：<br/>• 小米手环 9 Pro：3.1.190<br/>• 小米手环 10 / NFC：3.1.28、3.1.33<br/>• 小米手环 10 Pro：3.101.043<br/>• 小米手环 11 / NFC：4.100.179、4.100.188<br/>不在上述列表中的固件版本暂不支持，请勿升级固件或盲目付款！</span>",
+    "preview": [
+      "media/cover.png"
+    ],
+    "icon": "media/icon.png",
+    "cover": "media/cover.png",
+    "author": [
+      {
+        "name": "OrPudding",
+        "bindABAccount": true
+      }
+    ]
+  },
+  "links": [],
+  "downloads": {
+    "xmb9p": {
+      "version": "0.1.0",
+      "versionCode": 100,
+      "file_name": "downloads/neomusic-0.1.0(100)-band9pro.canopus"
+    },
+    "xmb10": {
+      "version": "0.1.0",
+      "versionCode": 100,
+      "file_name": "downloads/neomusic-0.1.0(100)-band10.canopus"
+    },
+    "xmb10nfc": {
+      "version": "0.1.0",
+      "versionCode": 100,
+      "file_name": "downloads/neomusic-0.1.0(100)-band10.canopus"
+    },
+    "xmb10p": {
+      "version": "0.1.0",
+      "versionCode": 100,
+      "file_name": "downloads/neomusic-0.1.0(100)-band10pro.canopus"
+    },
+    "xmb11": {
+      "version": "0.1.0",
+      "versionCode": 100,
+      "file_name": "downloads/neomusic-0.1.0(100)-band11.canopus"
+    },
+    "xmb11nfc": {
+      "version": "0.1.0",
+      "versionCode": 100,
+      "file_name": "downloads/neomusic-0.1.0(100)-band11.canopus"
+    }
+  },
+  "ext": {
+    "bundledResources": {
+      "required": [
+        {
+          "type": "resource",
+          "id": "canopus_manager"
+        },
+        {
+          "type": "plugin",
+          "name": "NeoMusic 同步器"
+        }
+      ]
+    }
+  }
+}

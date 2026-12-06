@@ -1,0 +1,21 @@
+{
+  "name": "NeoMusic 同步器",
+  "icon": "icon.png",
+  "version": "0.1.0",
+  "description": "将音乐、封面和歌词同步到 NeoMusic",
+  "author": "OrPudding",
+  "website": "",
+  "entry": "plugin.wasm",
+  "wasi_version": 3,
+  "api_level": 4,
+  "permissions": [
+    "device",
+    "canopusconnect.send",
+    "canopusconnect.listen",
+    "browser",
+    "interconnect"
+  ],
+  "additional_files": [
+    "wit-license.txt"
+  ]
+}
