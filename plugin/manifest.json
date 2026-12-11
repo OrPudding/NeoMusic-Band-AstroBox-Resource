@@ -1,7 +1,7 @@
 {
   "name": "NeoMusic 同步器",
   "icon": "icon.png",
-  "version": "0.1.0",
+  "version": "0.1.1",
   "description": "将音乐、封面和歌词同步到 NeoMusic",
   "author": "OrPudding",
   "website": "",
@@ -12,7 +12,6 @@
     "device",
     "canopusconnect.send",
     "canopusconnect.listen",
-    "browser",
     "interconnect"
   ],
   "additional_files": [
