@@ -3,12 +3,31 @@
     "id": "neomusic",
     "restype": "canopus",
     "name": "NeoMusic",
-    "description": "面向小米手环打造的 Canopus 原生音乐播放器，突破手环硬件边界，支持蓝牙耳机无线听歌与线性马达发声。<br/><br/><b>核心功能：</b><br/>• 蓝牙耳机 A2DP SBC 无线音频、线性马达 RTP 播放与蓝牙优先无缝切换<br/>• 本地 MP3 解码、双语滚动歌词、圆角专辑封面与全屏动态模糊背景<br/>• 耳机 AVRCP 播放/暂停/切歌控制、3 段与 10 段参量均衡器（EQ）、性能策略切换与睡眠定时<br/>• 配合 AstroBox「NeoMusic 同步器」插件支持本地导入、网易云扫码搜歌与歌单同步<br/><br/><span style=\"color: #ff6b6b; font-weight: 700\">购买与安装前请务必确认手环型号及精确固件版本（需配合 Canopus 模块管理器 2.1.0 及以上版本使用）：<br/>• 小米手环 9 Pro：3.1.190<br/>• 小米手环 10 / NFC：3.1.28、3.1.33<br/>• 小米手环 10 Pro：3.101.043<br/>• 小米手环 11 / NFC：4.100.179、4.100.188<br/>不在上述列表中的固件版本暂不支持，请勿升级固件或盲目付款！</span>",
+    "description": "面向小米手环开发的 Canopus 原生音乐播放器，支持蓝牙耳机无线听歌与线性马达发声\n\n**核心功能**\n- 蓝牙耳机 A2DP SBC 无线音频、线性马达 RTP 播放与蓝牙优先无缝切换\n- 本地 MP3 解码、双语滚动歌词、圆角专辑封面与全屏动态模糊背景\n- 耳机 AVRCP 播放/暂停/切歌控制、3 段与 10 段参量均衡器（EQ）、性能策略切换与睡眠定时\n- 配合 AstroBox「NeoMusic 同步器」插件支持本地导入、网易云扫码搜歌与歌单同步\n\n**兼容设备与固件**\n购买与安装前请确认手环型号及精确固件版本，并配合 Canopus 模块管理器 2.1.0 及以上版本使用\n- 小米手环 9 Pro：3.1.190\n- 小米手环 10 / NFC：3.1.28、3.1.33\n- 小米手环 10 Pro：3.101.043\n- 小米手环 11 / NFC：4.100.179、4.100.188\n不在上述列表中的固件版本暂不支持，请勿盲目付款！",
     "preview": [
-      "media/cover.png"
+      "media/promo_band10/01_player.webp",
+      "media/promo_band10/02_lyrics.webp",
+      "media/promo_band10/03_progress_control.webp",
+      "media/promo_band10/04_main_menu.webp",
+      "media/promo_band10/05_bt_connected.webp",
+      "media/promo_band10/06_volume_control.webp",
+      "media/promo_band10/07_output_mode.webp",
+      "media/promo_band10/08_eq_basic.webp",
+      "media/promo_band10/09_eq_advanced.webp",
+      "media/promo_band10/10_settings.webp",
+      "media/promo_band10pro/01_player.webp",
+      "media/promo_band10pro/02_lyrics.webp",
+      "media/promo_band10pro/03_progress_control.webp",
+      "media/promo_band10pro/04_main_menu.webp",
+      "media/promo_band10pro/05_bt_connected.webp",
+      "media/promo_band10pro/06_volume_control.webp",
+      "media/promo_band10pro/07_output_mode.webp",
+      "media/promo_band10pro/08_eq_basic.webp",
+      "media/promo_band10pro/09_eq_advanced.webp",
+      "media/promo_band10pro/10_settings.webp"
     ],
-    "icon": "media/icon.png",
-    "cover": "media/cover.png",
+    "icon": "media/icon.webp",
+    "cover": "media/cover.webp",
     "author": [
       {
         "name": "OrPudding",
@@ -20,33 +39,73 @@
   "downloads": {
     "xmb9p": {
       "version": "0.1.0",
-      "versionCode": 100,
-      "file_name": "downloads/neomusic-0.1.0(100)-band9pro.canopus"
+      "versionCode": 101,
+      "file_name": "downloads/neomusic-0.1.0(101)-band9pro.canopus",
+      "canopus": {
+        "abi": 2,
+        "targets": [
+          "xiaomi-band-9-pro-3.1.190"
+        ]
+      }
     },
     "xmb10": {
       "version": "0.1.0",
-      "versionCode": 100,
-      "file_name": "downloads/neomusic-0.1.0(100)-band10.canopus"
+      "versionCode": 101,
+      "file_name": "downloads/neomusic-0.1.0(101)-band10.canopus",
+      "canopus": {
+        "abi": 2,
+        "targets": [
+          "xiaomi-band-10-3.1.28",
+          "xiaomi-band-10-3.1.33"
+        ]
+      }
     },
     "xmb10nfc": {
       "version": "0.1.0",
-      "versionCode": 100,
-      "file_name": "downloads/neomusic-0.1.0(100)-band10.canopus"
+      "versionCode": 101,
+      "file_name": "downloads/neomusic-0.1.0(101)-band10.canopus",
+      "canopus": {
+        "abi": 2,
+        "targets": [
+          "xiaomi-band-10-3.1.28",
+          "xiaomi-band-10-3.1.33"
+        ]
+      }
     },
     "xmb10p": {
       "version": "0.1.0",
-      "versionCode": 100,
-      "file_name": "downloads/neomusic-0.1.0(100)-band10pro.canopus"
+      "versionCode": 101,
+      "file_name": "downloads/neomusic-0.1.0(101)-band10pro.canopus",
+      "canopus": {
+        "abi": 2,
+        "targets": [
+          "xiaomi-band-10-pro-3.101.043"
+        ]
+      }
     },
     "xmb11": {
       "version": "0.1.0",
-      "versionCode": 100,
-      "file_name": "downloads/neomusic-0.1.0(100)-band11.canopus"
+      "versionCode": 101,
+      "file_name": "downloads/neomusic-0.1.0(101)-band11.canopus",
+      "canopus": {
+        "abi": 2,
+        "targets": [
+          "xiaomi-band-11-4.100.179",
+          "xiaomi-band-11-4.100.188"
+        ]
+      }
     },
     "xmb11nfc": {
       "version": "0.1.0",
-      "versionCode": 100,
-      "file_name": "downloads/neomusic-0.1.0(100)-band11.canopus"
+      "versionCode": 101,
+      "file_name": "downloads/neomusic-0.1.0(101)-band11.canopus",
+      "canopus": {
+        "abi": 2,
+        "targets": [
+          "xiaomi-band-11-4.100.179",
+          "xiaomi-band-11-4.100.188"
+        ]
+      }
     }
   },
   "ext": {
@@ -58,9 +117,12 @@
         },
         {
           "type": "plugin",
-          "name": "NeoMusic 同步器"
+          "id": "NeoMusic 同步器"
         }
       ]
+    },
+    "canopusManager": {
+      "minVersion": "2.1.0"
     }
   }
 }
