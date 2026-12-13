@@ -38,13 +38,13 @@
   "links": [],
   "downloads": {
     "xmb9p": {
-      "version": "0.2.0",
-      "versionCode": 120,
-      "file_name": "downloads/neomusic-0.2.0(120)-band9pro.canopus",
+      "version": "0.2.2",
+      "versionCode": 122,
+      "file_name": "downloads/neomusic-0.2.2(122)-band9pro.canopus",
       "updatelogs": [
         {
-          "version": "0.2.0",
-          "content": "- 新增 兼容性测试 激活前就可以检查\n- 新增 英文界面 跟随 AstroBox 的语言设置\n- 新增 马达播放 强度上限提升至 300%\n- 修复 部分手环马达无法播放的问题\n- 修复 马达播放后系统振动异常的问题\n- 改进 删除歌曲的稳定性"
+          "version": "0.2.2",
+          "content": "- 修复 部分老旧蓝牙设备无法播放问题\n- 优化 蓝牙播放最低音量过大问题"
         }
       ],
       "canopus": {
@@ -55,13 +55,13 @@
       }
     },
     "xmb10": {
-      "version": "0.2.0",
-      "versionCode": 120,
-      "file_name": "downloads/neomusic-0.2.0(120)-band10.canopus",
+      "version": "0.2.2",
+      "versionCode": 122,
+      "file_name": "downloads/neomusic-0.2.2(122)-band10.canopus",
       "updatelogs": [
         {
-          "version": "0.2.0",
-          "content": "- 新增 兼容性测试 激活前就可以检查\n- 新增 英文界面 跟随 AstroBox 的语言设置\n- 新增 马达播放 强度上限提升至 300%\n- 修复 部分手环马达无法播放的问题\n- 修复 马达播放后系统振动异常的问题\n- 改进 删除歌曲的稳定性"
+          "version": "0.2.2",
+          "content": "- 修复 部分老旧蓝牙设备无法播放问题\n- 优化 蓝牙播放最低音量过大问题"
         }
       ],
       "canopus": {
@@ -73,13 +73,13 @@
       }
     },
     "xmb10nfc": {
-      "version": "0.2.0",
-      "versionCode": 120,
-      "file_name": "downloads/neomusic-0.2.0(120)-band10.canopus",
+      "version": "0.2.2",
+      "versionCode": 122,
+      "file_name": "downloads/neomusic-0.2.2(122)-band10.canopus",
       "updatelogs": [
         {
-          "version": "0.2.0",
-          "content": "- 新增 兼容性测试 激活前就可以检查\n- 新增 英文界面 跟随 AstroBox 的语言设置\n- 新增 马达播放 强度上限提升至 300%\n- 修复 部分手环马达无法播放的问题\n- 修复 马达播放后系统振动异常的问题\n- 改进 删除歌曲的稳定性"
+          "version": "0.2.2",
+          "content": "- 修复 部分老旧蓝牙设备无法播放问题\n- 优化 蓝牙播放最低音量过大问题"
         }
       ],
       "canopus": {
@@ -91,13 +91,13 @@
       }
     },
     "xmb10p": {
-      "version": "0.2.0",
-      "versionCode": 121,
-      "file_name": "downloads/neomusic-0.2.0(121)-band10pro.canopus",
+      "version": "0.2.2",
+      "versionCode": 122,
+      "file_name": "downloads/neomusic-0.2.2(122)-band10pro.canopus",
       "updatelogs": [
         {
-          "version": "0.2.0",
-          "content": "- 修复 部分 Band 10 Pro 马达始终缓冲中的问题"
+          "version": "0.2.2",
+          "content": "- 修复 部分老旧蓝牙设备无法播放问题\n- 优化 蓝牙播放最低音量过大问题"
         }
       ],
       "canopus": {
@@ -108,13 +108,13 @@
       }
     },
     "xmb11": {
-      "version": "0.2.0",
-      "versionCode": 120,
-      "file_name": "downloads/neomusic-0.2.0(120)-band11.canopus",
+      "version": "0.2.2",
+      "versionCode": 122,
+      "file_name": "downloads/neomusic-0.2.2(122)-band11.canopus",
       "updatelogs": [
         {
-          "version": "0.2.0",
-          "content": "- 新增 兼容性测试 激活前就可以检查\n- 新增 英文界面 跟随 AstroBox 的语言设置\n- 新增 马达播放 强度上限提升至 300%\n- 修复 部分手环马达无法播放的问题\n- 修复 马达播放后系统振动异常的问题\n- 改进 删除歌曲的稳定性"
+          "version": "0.2.2",
+          "content": "- 修复 部分老旧蓝牙设备无法播放问题\n- 优化 蓝牙播放最低音量过大问题"
         }
       ],
       "canopus": {
@@ -126,13 +126,13 @@
       }
     },
     "xmb11nfc": {
-      "version": "0.2.0",
-      "versionCode": 120,
-      "file_name": "downloads/neomusic-0.2.0(120)-band11.canopus",
+      "version": "0.2.2",
+      "versionCode": 122,
+      "file_name": "downloads/neomusic-0.2.2(122)-band11.canopus",
       "updatelogs": [
         {
-          "version": "0.2.0",
-          "content": "- 新增 兼容性测试 激活前就可以检查\n- 新增 英文界面 跟随 AstroBox 的语言设置\n- 新增 马达播放 强度上限提升至 300%\n- 修复 部分手环马达无法播放的问题\n- 修复 马达播放后系统振动异常的问题\n- 改进 删除歌曲的稳定性"
+          "version": "0.2.2",
+          "content": "- 修复 部分老旧蓝牙设备无法播放问题\n- 优化 蓝牙播放最低音量过大问题"
         }
       ],
       "canopus": {
